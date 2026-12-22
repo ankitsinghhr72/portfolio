@@ -18,11 +18,11 @@ const portfolio = {
 
   projects: [
     {
-      name: "BharatBhoj",
+      name: "RajBhoj",
       type: "Web Development",
       description: "A food-focused project built to create a useful digital experience.",
-      github: "#",
-      demo: "#"
+      github: "#",https://6a1469552d47007782734066--eclectic-puffpuff-662c56.netlify.app/
+      demo: "#"https://6a1469552d47007782734066--eclectic-puffpuff-662c56.netlify.app/
     },
     {
       name: "College Life Simulator",
