@@ -25,11 +25,11 @@ const portfolio = {
       demo: "#"https://6a1469552d47007782734066--eclectic-puffpuff-662c56.netlify.app/
     },
     {
-      name: "College Life Simulator",
-      type: "Game Development",
-      description: "A university-themed game concept focused on an interactive college experience.",
-      github: "#",
-      demo: "#"
+      name: "Gramveda",
+      type: "Web Development",
+      description: " A digital platform designed to connect rural communities with technology and provide useful digital solutions",
+      github: "#",https://strong-lollipop-47567e.netlify.app/
+      demo: "#"https://strong-lollipop-47567e.netlify.app/
     }
   ]
 };
